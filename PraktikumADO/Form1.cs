@@ -17,5 +17,14 @@ namespace PraktikumADO
         SqlConnection conn;
         SqlCommand cmd;
 
+        private void Koneksi()
+        {
+            conn = new SqlConnection(
+                "Data Source=DEVALLDINOZAIN\\DEV; Initial Catalog=DBAkademikADO; Integrated Security=True"
+            );
+        }
+
+
+
         
 }
