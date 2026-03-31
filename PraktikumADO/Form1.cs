@@ -42,12 +42,10 @@ namespace PraktikumADO
             {
                 Koneksi();
                 conn.Open();
-                
+                MessageBox.Show("Koneksi ke database berhasil");
+                conn.Close();
             }
-            catch (Exception ex)
-            {
-              
-            }
+            
         }
 
         
